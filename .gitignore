@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.env
+venv/
+env/
+.vscode/
+*.log
+/*.sqlite3
+# keep DB in repo if you want; remove the next line to include DB
+# airport.db
